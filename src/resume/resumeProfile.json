@@ -1,0 +1,8 @@
+{
+  "name": "Nabhya Sharma",
+  "roles": ["Software Engineer", "Frontend Engineer"],
+  "skills": ["Flutter", "Node.js", "Firebase", "REST APIs", "AWS"],
+  "experience": "3+ years",
+  "remoteOnly": true,
+  "targetSalaryUSD": 24000
+}
